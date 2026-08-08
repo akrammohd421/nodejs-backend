@@ -16,5 +16,18 @@
   "dependencies": {
     "dotenv": "^17.2.3",
     "express": "^5.2.1"
-  }
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.2",
+    "tsx": "^4.23.8",
+    "typescript": "^7.0.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akrammohd421/nodejs-backend.git"
+  },
+  "bugs": {
+    "url": "https://github.com/akrammohd421/nodejs-backend/issues"
+  },
+  "homepage": "https://github.com/akrammohd421/nodejs-backend#readme"
 }
